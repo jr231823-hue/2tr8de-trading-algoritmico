@@ -14,7 +14,13 @@ Live HTML SHA256 before changes: 6e23dc3ba5843ecfbedc8f99831f110e296a14f46e893a5
 ## Checkout
 
 Existing Diamond link https://buy.stripe.com/aFa4gy4bEeoA4zUcLxeEo1M was opened and shows ARUM LLC, Diamond website, $3,995.00. Taxes are calculated by Stripe based on address. No purchase was made.
-No verified checkout links exist for Vector, Vector + Portafolio, Vector Privado or One-on-One in the inspected live page/repository. These cards have disabled registration buttons and a short availability message. No Stripe URLs were invented or repurposed.
+The three user-supplied Vector checkouts were verified in the browser on 2026-11-29. All show ARUM LLC and live payment mode:
+
+- Vector: https://buy.stripe.com/28EdR84bEa8kgiCbHteEo25 — $297.00, “Vector (Black Friday 4 sesiones)”.
+- Vector + Portafolio: https://buy.stripe.com/14A6oG7nQfsE8QafXJeEo26 — $697.00, “Vector + Portafolio (Black Friday 5 sesiones)”.
+- Vector Privado: https://buy.stripe.com/9B67sK4bE80c2rM3aXeEo27 — $1,497.00, “Vector Privado (Black Friday 4 sesiones 1-1)”.
+
+These links are now connected to the corresponding homepage cards. The Stripe product names still contain Black Friday and must be renamed in Stripe before the evergreen offer is complete. No checkout purchase was made. The visible checkout titles confirm session counts, but do not independently describe the portfolio review. One-on-One still lacks a verified checkout link and remains disabled.
 
 ## Validation
 
