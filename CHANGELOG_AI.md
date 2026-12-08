@@ -265,3 +265,18 @@ Notes:            Commit created locally only, after the diff was shown.
                   Push and deploy remain separate, explicitly-approved steps
                   not taken here.
 ---
+---
+Date:             2026-11-29
+Change:           Add Framework Vector section (Vector $297, Vector + Portafolio
+                  $697, Vector Privado $1,497) and a "Vector" nav link.
+Why:              Offer the three Vector programs permanently on 2tr8de.com.
+Files changed:    index.html, CHANGELOG_AI.md
+Testing:          Base is the live 2tr8de.com HTML (SHA256 6e23dc3b...7fd),
+                  rebuilt and hash-verified. Only additions: Vector CSS,
+                  #vector section, nav link. Stripe links: 28EdR84bEa8kgiCbHteEo25,
+                  14A6oG7nQfsE8QafXJeEo26, 9B67sK4bE80c2rM3aXeEo27. No horizontal
+                  scroll at 390px and 1440px.
+Rollback:         Roll back to the previous production deployment in Cloudflare
+                  Pages (project 2tr8de-trading-algoritmico).
+Notes:            main did not match live before this change; index.html here
+                  is the live page plus Vector. Supersedes feat/framework-vector.
