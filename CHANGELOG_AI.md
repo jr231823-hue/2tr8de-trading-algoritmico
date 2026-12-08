@@ -3,6 +3,17 @@
 AI/developer-readable changelog for the public static marketing site.
 
 ---
+Date:             2026-12-08
+Issue:            n/a
+Change:           add static email-signature logo asset
+Why:              Team email signatures (Purelymail, 2tr8de.com) need the 2T
+                  mark as a hosted PNG so Apple Mail dark mode and other
+                  clients do not recolor it.
+Files changed:    assets/logo-firma.png, CHANGELOG_AI.md
+Testing:          168x168 PNG (3x of 56px display), 2 KB. No change to
+                  index.html or _headers.
+Rollback:         Revert this commit and push to main.
+---
 Date:             2026-07-17
 Issue:            2TR-66
 Change:           prepare public static landing-page repository locally
